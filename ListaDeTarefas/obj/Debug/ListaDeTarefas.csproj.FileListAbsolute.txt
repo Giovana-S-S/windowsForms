@@ -1,0 +1,11 @@
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\bin\Debug\ListaDeTarefas.exe.config
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\bin\Debug\ListaDeTarefas.exe
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\bin\Debug\ListaDeTarefas.pdb
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.csproj.AssemblyReference.cache
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.csproj.SuggestedBindingRedirects.cache
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.Form1.resources
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.Properties.Resources.resources
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.csproj.GenerateResource.cache
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.csproj.CoreCompileInputs.cache
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.exe
+C:\giovanapa\POO\ListaDeTarefas\ListaDeTarefas\obj\Debug\ListaDeTarefas.pdb
