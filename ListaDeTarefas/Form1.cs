@@ -22,7 +22,10 @@ namespace ListaDeTarefas
            
             listBox1.Items.Add(textBox1.Text);
             textBox1.Clear();
+            textBox1.Focus();
         }
+
+        
 
         private void button2_Click(object sender, EventArgs e)
         {
@@ -30,5 +33,7 @@ namespace ListaDeTarefas
             listBox1.Items.Remove(listBox1.SelectedItem);
 
         }
+
+     
     }
 }
